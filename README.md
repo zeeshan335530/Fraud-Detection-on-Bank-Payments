@@ -1,3 +1,7 @@
+## 🚀 Live Demo
+
+👉 [**Open Live Fraud Detection Application**](https://fraud-detection-on-bank-payments-1.onrender.com)
+
 # 💳 Fraud Detection on Bank Payments
 
 A Machine Learning based web application designed to detect fraudulent bank payment transactions. The project uses a **Random Forest Classifier** for fraud detection and **Flask** to provide an interactive web interface.
